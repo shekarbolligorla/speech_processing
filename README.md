@@ -23,11 +23,8 @@ Run the experiment:
 python hmm_gmm_spoken_command_recognition.py
 ```
 
-Generate or refresh the report:
 
-```powershell
-python create_assignment_report.py
-```
+
 
 The generated recognition CSV contains the reference command, predicted command,
 correct/wrong status and speaker hash for every test recording.
