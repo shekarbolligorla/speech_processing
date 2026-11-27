@@ -1,0 +1,8 @@
+Training examples: 1250
+Test examples: 48
+Accuracy: 0.229167
+Accuracy percent: 22.92%
+WER: 0.770833
+Substitutions: 37
+Deletions: 0
+Insertions: 0
